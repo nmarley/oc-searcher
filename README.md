@@ -36,3 +36,12 @@ oc-search --db /other/path.db "query" # Use a different database
 ```
 
 The database is opened read-only, so it is safe to run against a live OpenCode instance.
+
+## License
+
+This project is licensed under either of
+
+ * MIT license ([LICENSE-MIT](LICENSE-MIT) or
+   https://opensource.org/licenses/MIT)
+ * Apache License, Version 2.0, ([LICENSE-APACHE](LICENSE-APACHE) or
+   https://www.apache.org/licenses/LICENSE-2.0)
